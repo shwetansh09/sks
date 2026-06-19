@@ -1,0 +1,32 @@
+[
+  {
+    "image": "images/amul.jpg",
+    "name": "Amul Protein Blueberry Shake",
+    "description": "20g protein, no added sugar, low fat — a healthy on-the-go shake fresh at our store."
+  },
+  {
+    "image": "images/but.jpg",
+    "name": "Amul Butter Cookies",
+    "description": "Made with real Amul butter, no added vegetable oil — rich, crumbly, and utterly delicious."
+  },
+  {
+    "image": "images/choco.jpg",
+    "name": "Sunfeast Dark Fantasy Big Choco Fills",
+    "description": "Generous dark chocolate filling inside a golden biscuit — a favourite for chocolate lovers."
+  },
+  {
+    "image": "images/her.jpg",
+    "name": "Hershey's Cookies 'N' Creme",
+    "description": "Classic white chocolate with cookie crumbles — now with even more cookies in every bar."
+  },
+  {
+    "image": "images/pea.jpg",
+    "name": "MyFitness Chocolate Peanut Butter Crispy",
+    "description": "Dark chocolate, rice crisps & premium roasted peanuts — no artificial flavour or colour."
+  },
+  {
+    "image": "images/pintola.jpg",
+    "name": "Pintola High Protein Oats – Chocolate",
+    "description": "26% protein, 10% fibre, 0% refined sugar — sweetened with jaggery, no cooking required."
+  }
+]

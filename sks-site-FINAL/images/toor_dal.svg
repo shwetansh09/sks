@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500">
+<rect width="700" height="500" fill="#EAF1F8"/>
+<circle cx="350.0" cy="210.0" r="110.0" fill="#0F4C81" opacity="0.9"/>
+<rect x="224.0" y="300.0" width="252.0" height="90.0" rx="8" fill="#0F4C81" opacity="0.55"/>
+<text x="50%" y="460.0" font-family="Arial" font-size="35.0" fill="#0F4C81" text-anchor="middle" opacity="0.8">Dal</text>
+</svg>
